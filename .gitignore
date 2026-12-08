@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local workbooks, logs, and screenshots
+Products.xlsx
+BSR_History.xlsx
+~$*.xlsx
+logs/
+scheduler.log
+Screenshot*.png
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.DS_Store
